@@ -1,5 +1,5 @@
 ***Settings ***
-Documentation   Page de carrinho armazena, os elementos de interação da automação na area logada de compras
+Documentation   Page de carrinho armazena, os elementos de interação da automação na area logada de compras.
 Library         Browser
 
 ***Variables ***
